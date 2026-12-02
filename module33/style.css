@@ -1,0 +1,9 @@
+.age_error{
+    visibility: none;
+    color: red;
+}
+
+.name_error{
+    visibility: none;
+    color:blue;
+}
